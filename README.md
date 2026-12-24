@@ -14,6 +14,7 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 ## 🔥 Heating & energy
 
 * **[opentherm-boiler-esphome](https://github.com/HonzaZerak/opentherm-boiler-esphome)** – OpenTherm gas boiler control (DIYLESS shield)
+* **[electricity-water-meter-esphome](https://github.com/HonzaZerak/electricity-water-meter-esphome)** – Smart electricity meter (DLMS RS485) + water meter
 * **[gas-meter-pump-monitor-esphome](https://github.com/HonzaZerak/gas-meter-pump-monitor-esphome)** – Gas meter counter in flash + Grundfos UPM3 pump monitor
 * **[tigo-rs485-sniffer-esphome](https://github.com/HonzaZerak/tigo-rs485-sniffer-esphome)** – Tigo CCA/TAP RS485 sniffer + TCP bridge
 * **[wattrouter-eco-usb-reader](https://github.com/HonzaZerak/wattrouter-eco-usb-reader)** – WATTrouter ECO – USB read-only reader
