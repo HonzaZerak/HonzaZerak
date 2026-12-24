@@ -17,7 +17,6 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 * **[electricity-water-meter-esphome](https://github.com/HonzaZerak/electricity-water-meter-esphome)** – Smart electricity meter (DLMS RS485) + water meter
 * **[gas-meter-pulse-counter-esphome](https://github.com/HonzaZerak/gas-meter-pulse-counter-esphome)** – Gas meter pulse counter, reading stored in flash
 * **[grundfos-upm3-pwm-monitor-esphome](https://github.com/HonzaZerak/grundfos-upm3-pwm-monitor-esphome)** – Grundfos UPM3 circulation pump monitor (PWM feedback)
-* **[tigo-rs485-sniffer-esphome](https://github.com/HonzaZerak/tigo-rs485-sniffer-esphome)** – Tigo CCA/TAP RS485 sniffer + TCP bridge
 * **[wattrouter-eco-usb-reader](https://github.com/HonzaZerak/wattrouter-eco-usb-reader)** – WATTrouter ECO – USB read-only reader
 
 ## 🏡 House & garden
