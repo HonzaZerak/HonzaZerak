@@ -24,4 +24,3 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 
 
 ---
-🇨🇿 Projekty pro Home Assistant a ESPHome – spotřebiče a domácí systémy bez cloudu.
