@@ -22,7 +22,6 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 
 ## 🏡 House & garden
 
-* **[well-level-modbus-esphome](https://github.com/HonzaZerak/well-level-modbus-esphome)** – Well water level & volume (RS485 Modbus)
 * **[robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome)** – Servo door for a robot vacuum house
 
 ---
