@@ -22,7 +22,6 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 
 ## 🏡 House & garden
 
-* **[robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome)** – Servo door for a robot vacuum house
 
 ---
 🇨🇿 Projekty pro Home Assistant a ESPHome – spotřebiče a domácí systémy bez cloudu.
