@@ -19,3 +19,7 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 * **[grundfos-upm3-pwm-monitor-esphome](https://github.com/HonzaZerak/grundfos-upm3-pwm-monitor-esphome)** – Grundfos UPM3 circulation pump monitor (PWM feedback)
 * **[tigo-taptap-usr-dr134-home-assistant](https://github.com/HonzaZerak/tigo-taptap-usr-dr134-home-assistant)** – Tigo optimizers without cloud – USR-DR134 + TapTap
 * **[wattrouter-eco-usb-reader](https://github.com/HonzaZerak/wattrouter-eco-usb-reader)** – WATTrouter ECO – USB read-only reader
+
+## 🔧 Repairs
+
+* **[tapo-c200-unbrick-uart-recovery](https://github.com/HonzaZerak/tapo-c200-unbrick-uart-recovery)** – Tapo C200 v1 unbrick – UART console + hidden Ethernet recovery
