@@ -30,3 +30,7 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 ## 🎙️ Voice
 
 * **[home-assistant-voice-pe-custom-wake-word](https://github.com/Olaf-laboratory/home-assistant-voice-pe-custom-wake-word)** – Voice PE – train your own wake word (Home Assistant add-on)
+
+## 🖨️ Home Assistant add-ons
+
+* **[home-assistant-scanner-addon](https://github.com/Olaf-laboratory/home-assistant-scanner-addon)** – scan from your network printer/scanner to PDF with one tap (HP, eSCL/AirScan)
