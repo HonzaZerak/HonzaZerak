@@ -1,3 +1,5 @@
+<img src="assets/olaf-logo.png" width="120" align="right" alt="OLAF logo">
+
 # Hi, I'm OLAF 👋
 
 DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered appliances and home systems, no cloud needed.
