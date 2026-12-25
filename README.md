@@ -1,4 +1,4 @@
-# Hi, I'm ZetorX 👋
+# Hi, I'm OLAF 👋
 
 DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered appliances and home systems, no cloud needed.
 
@@ -24,3 +24,7 @@ DIY **Home Assistant + ESPHome** projects – mostly reverse-engineered applianc
 ## 🔧 Repairs
 
 * **[tapo-c200-unbrick-uart-recovery](https://github.com/HonzaZerak/tapo-c200-unbrick-uart-recovery)** – Tapo C200 v1 unbrick – UART console + hidden Ethernet recovery
+
+## 🎙️ Voice
+
+* **[home-assistant-voice-pe-custom-wake-word](https://github.com/HonzaZerak/home-assistant-voice-pe-custom-wake-word)** – Voice PE – train your own wake word (Home Assistant add-on)
